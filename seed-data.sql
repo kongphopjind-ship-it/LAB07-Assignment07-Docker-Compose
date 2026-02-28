@@ -1,4 +1,4 @@
--- 1. สร้างตาราง (เหมือนเดิม)
+-- 1. สร้างตารางสำหรับเก็บข้อมูลนักศึกษา
 CREATE TABLE IF NOT EXISTS `students` (
     `id` INT AUTO_INCREMENT PRIMARY KEY,
     `student_id` VARCHAR(15) NOT NULL,
@@ -15,4 +15,5 @@ VALUES
 ('6601000100', 'นายสมชาย ใจดี', 'somchai-dev', 'somchai.j@mail.com', 'Submitted'),
 ('6601000200', 'นางสาวสมหญิง รักเรียน', 'somying-it', 'somying.r@mail.com', 'In Progress'),
 -- ใส่ข้อมูลจริงของคุณที่บรรทัดนี้ --
-('รหัสนักศึกษา', 'ชื่อ-นามสกุล ของคุณ', 'username-ของคุณ', 'อีเมล-ของคุณ', 'Submitted');
+('1660702455', 'นายก้องภพ จินดาพรสุข', 'kongphop-it', 'kongphop.jind@bumail.net', 'Submitted');
+
